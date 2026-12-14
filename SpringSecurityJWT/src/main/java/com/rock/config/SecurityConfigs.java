@@ -51,11 +51,11 @@ public class SecurityConfigs {
 	}
 	
 	//sessionCreationPolicy we are telling spring that calls are stateless
-	//addFilterBefore we have to add our own filter first otherwise generally UsernamePasswordAuthenticationFilter will be executed
+	//addFilterBefore we  have to add our own filter first otherwise generally UsernamePasswordAuthenticationFilter will be executed
 	
 	
 	//AuthenticationManager creating bean for here bcz we are using this in service layer to validate the authentication
-	//if authentication success then we retrun jwt token
+	//if authentication success then we retrun jwt token.
 	@Bean
 	AuthenticationManager authenticationManager(AuthenticationConfiguration authenticationConfiguration) {
 		return authenticationConfiguration.getAuthenticationManager();	
