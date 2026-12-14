@@ -55,7 +55,7 @@ public class SecurityConfigs {
 	
 	
 	//AuthenticationManager creating bean for here bcz we are using this in service layer to validate the authentication
-	//if authentication success then we retrun jwt token.
+	//if authentication success then we retrun jwt token.....
 	@Bean
 	AuthenticationManager authenticationManager(AuthenticationConfiguration authenticationConfiguration) {
 		return authenticationConfiguration.getAuthenticationManager();	
