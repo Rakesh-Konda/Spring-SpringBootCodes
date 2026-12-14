@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<form th:action="@{/login}" method="post">
+
+<label for="email">Enter mail</label>
+<input type="text" name="email" /><br>
+<label for="pswd">Enter password</label>
+<input type="password" name ="pswd" /><br>
+
+<input type="submit" value="Login"/>
+
+</form>
+
+
+<hr>
+<br>
+
+
+<form th:action="@{/login}" method="post" th:object="${user}">
+
+		<label for="email">Enter mail</label>
+		<input type="text" th:field="*{email}" /><br>
+		<label for="pswd">Enter password</label>
+		<input type="password" th:field ="*{pswd}" /><br>
+		
+		<input type="submit" value="Login"/>
+
+</form>
+
+</body>
+</html>

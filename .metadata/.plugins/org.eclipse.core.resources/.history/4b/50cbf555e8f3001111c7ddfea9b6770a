@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<form action="@{login}" method="post">
+
+<label for="email">Enter mail</label>
+<input type="text" name="email" /><br>
+<label for="password">Enter password</label>
+<input type="password" name ="pswd" /><br>
+
+<input type="submit" value="Login"/>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+spring.application.name=SpringSecurityJWT
+
+jwt.secret=V7mQ2xK9pL4nR8sT5wY1aB6cD0eF3gHjU9kN2pX4zA8=
+jwt.expiration=300000
+
+spring.datasource.url=jdbc:mysql://localhost:3306/springSecurity
+spring.datasource.password=root
+spring.datasource.username=root
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.hibernate.ddl-auto=create
+
+spring.jpa.show-sql=true

@@ -1,0 +1,5 @@
+package com.rock.model;
+
+public class Product {
+
+}

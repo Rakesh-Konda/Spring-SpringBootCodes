@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3205876680.index
+3833829647.index
+1388914327.index
+1029211331.index
+1330810227.index
+221249925.index
+3771368980.index

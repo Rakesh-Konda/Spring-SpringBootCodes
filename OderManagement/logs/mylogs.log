@@ -1,0 +1,333 @@
+2026-12-11T15:04:39.710+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Starting OderManagementApplication using Java 17.0.12 with PID 26348 (C:\Users\rakes\Downloads\Spring codes\OderManagement\target\classes started by rakes in C:\Users\rakes\Downloads\Spring codes\OderManagement)
+2026-12-11T15:04:39.726+05:30 DEBUG 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-11T15:04:39.728+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T15:04:39.876+05:30  INFO 26348 --- [OderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-11T15:04:39.879+05:30  INFO 26348 --- [OderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-11T15:04:42.238+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T15:04:42.423+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 160 ms. Found 3 JPA repository interfaces.
+2026-12-11T15:04:44.543+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-11T15:04:44.574+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T15:04:44.575+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T15:04:44.755+05:30  INFO 26348 --- [OderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4875 ms
+2026-12-11T15:04:45.565+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T15:04:45.704+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-11T15:04:46.939+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T15:04:47.028+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-11T15:04:47.966+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1afdf8e5
+2026-12-11T15:04:47.974+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-11T15:04:48.199+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/odermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: odermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T15:04:50.757+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T15:04:50.943+05:30  INFO 26348 --- [OderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:04:51.273+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-11T15:04:52.343+05:30  WARN 26348 --- [OderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T15:04:54.019+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-11T15:04:54.137+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-11T15:04:54.148+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Started OderManagementApplication in 15.462 seconds (process running for 16.66)
+2026-12-11T15:04:54.158+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-11T15:04:54.158+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-11T15:04:55.190+05:30  INFO 26348 --- [OderManagement] [RMI TCP Connection(2)-192.168.0.151] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T15:04:55.190+05:30  INFO 26348 --- [OderManagement] [RMI TCP Connection(2)-192.168.0.151] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T15:04:55.192+05:30  INFO 26348 --- [OderManagement] [RMI TCP Connection(2)-192.168.0.151] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-11T15:05:05.616+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 525 ms
+2026-12-11T15:06:34.620+05:30  INFO 26348 --- [OderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-11T15:06:34.629+05:30  INFO 26348 --- [OderManagement] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-11T15:06:34.855+05:30  INFO 26348 --- [OderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-11T15:06:34.865+05:30  INFO 26348 --- [OderManagement] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:06:34.871+05:30  INFO 26348 --- [OderManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-11T15:06:34.928+05:30  INFO 26348 --- [OderManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-11T15:06:35.051+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Starting OderManagementApplication using Java 17.0.12 with PID 26348 (C:\Users\rakes\Downloads\Spring codes\OderManagement\target\classes started by rakes in C:\Users\rakes\Downloads\Spring codes\OderManagement)
+2026-12-11T15:06:35.051+05:30 DEBUG 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-11T15:06:35.052+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T15:06:35.336+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T15:06:35.357+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 3 JPA repository interfaces.
+2026-12-11T15:06:35.556+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-11T15:06:35.556+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T15:06:35.556+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T15:06:35.596+05:30  INFO 26348 --- [OderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 541 ms
+2026-12-11T15:06:35.714+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T15:06:35.750+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T15:06:35.751+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-11T15:06:35.767+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3feeb80
+2026-12-11T15:06:35.768+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-11T15:06:35.770+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/odermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: odermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T15:06:35.869+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T15:06:35.889+05:30  INFO 26348 --- [OderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:06:36.041+05:30  WARN 26348 --- [OderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T15:06:36.436+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-11T15:06:36.476+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-11T15:06:36.480+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Started OderManagementApplication in 1.464 seconds (process running for 118.991)
+2026-12-11T15:06:36.482+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-11T15:06:36.482+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-11T15:06:36.484+05:30  INFO 26348 --- [OderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-11T15:06:45.165+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T15:06:45.168+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T15:06:45.175+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2026-12-11T15:06:45.188+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] com.item.controller.ItemController       : Before the method getItemById
+2026-12-11T15:08:54.767+05:30  INFO 26348 --- [OderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-11T15:08:54.772+05:30  INFO 26348 --- [OderManagement] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-11T15:08:54.981+05:30  INFO 26348 --- [OderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-11T15:08:54.985+05:30  INFO 26348 --- [OderManagement] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:08:54.986+05:30  INFO 26348 --- [OderManagement] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-11T15:08:54.990+05:30  INFO 26348 --- [OderManagement] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-12-11T15:08:55.093+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Starting OderManagementApplication using Java 17.0.12 with PID 26348 (C:\Users\rakes\Downloads\Spring codes\OderManagement\target\classes started by rakes in C:\Users\rakes\Downloads\Spring codes\OderManagement)
+2026-12-11T15:08:55.093+05:30 DEBUG 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-11T15:08:55.094+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T15:08:55.342+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T15:08:55.365+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 21 ms. Found 3 JPA repository interfaces.
+2026-12-11T15:08:55.520+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-11T15:08:55.521+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T15:08:55.521+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T15:08:55.550+05:30  INFO 26348 --- [OderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 454 ms
+2026-12-11T15:08:55.656+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T15:08:55.717+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T15:08:55.719+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-11T15:08:55.735+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3a63ffac
+2026-12-11T15:08:55.736+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-11T15:08:55.737+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/odermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: odermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T15:08:55.833+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T15:08:55.856+05:30  INFO 26348 --- [OderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:08:56.014+05:30  WARN 26348 --- [OderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T15:08:56.489+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-11T15:08:56.524+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-11T15:08:56.533+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Started OderManagementApplication in 1.464 seconds (process running for 259.045)
+2026-12-11T15:08:56.537+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-11T15:08:56.538+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-11T15:08:56.540+05:30  INFO 26348 --- [OderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-11T15:08:59.039+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T15:08:59.039+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T15:08:59.044+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-11T15:08:59.051+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-2] com.item.controller.ItemController       : Before the method getItemById
+2026-12-11T15:08:59.068+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-2] com.item.controller.ItemController       : After the method getItemById
+2026-12-11T15:11:51.213+05:30  INFO 26348 --- [OderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-11T15:11:51.220+05:30  INFO 26348 --- [OderManagement] [Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-11T15:11:51.443+05:30  INFO 26348 --- [OderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-11T15:11:51.448+05:30  INFO 26348 --- [OderManagement] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:11:51.449+05:30  INFO 26348 --- [OderManagement] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-12-11T15:11:51.453+05:30  INFO 26348 --- [OderManagement] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-12-11T15:11:51.560+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Starting OderManagementApplication using Java 17.0.12 with PID 26348 (C:\Users\rakes\Downloads\Spring codes\OderManagement\target\classes started by rakes in C:\Users\rakes\Downloads\Spring codes\OderManagement)
+2026-12-11T15:11:51.560+05:30 DEBUG 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-11T15:11:51.561+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T15:11:51.808+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T15:11:51.840+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-11T15:11:52.048+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-11T15:11:52.050+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T15:11:52.051+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T15:11:52.091+05:30  INFO 26348 --- [OderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 529 ms
+2026-12-11T15:11:52.212+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T15:11:52.246+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T15:11:52.265+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-11T15:11:52.281+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3c3369a6
+2026-12-11T15:11:52.281+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-11T15:11:52.285+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/odermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: odermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T15:11:52.377+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T15:11:52.398+05:30  INFO 26348 --- [OderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:11:52.557+05:30  WARN 26348 --- [OderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T15:11:53.066+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-11T15:11:53.101+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-11T15:11:53.107+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Started OderManagementApplication in 1.581 seconds (process running for 435.618)
+2026-12-11T15:11:53.109+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-11T15:11:53.110+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-11T15:11:53.112+05:30  INFO 26348 --- [OderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-11T15:12:01.153+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T15:12:01.154+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T15:12:01.159+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-11T15:12:01.168+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] com.item.controller.ItemController       : Before the method getItemById
+2026-12-11T15:12:01.181+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] com.item.controller.ItemController       : After the method getItemById
+2026-12-11T15:12:04.011+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-4] com.item.controller.ItemController       : Before the method getItemById
+2026-12-11T15:12:04.023+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-4] com.item.controller.ItemController       : After the method getItemById
+2026-12-11T15:12:04.036+05:30  WARN 26348 --- [OderManagement] [http-nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.item.exceptions.ItemNotFoundException: Item not found with id : 111]
+2026-12-11T15:13:03.563+05:30  INFO 26348 --- [OderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-11T15:13:03.568+05:30  INFO 26348 --- [OderManagement] [Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-11T15:13:03.820+05:30  INFO 26348 --- [OderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-11T15:13:03.826+05:30  INFO 26348 --- [OderManagement] [Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:13:03.827+05:30  INFO 26348 --- [OderManagement] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-12-11T15:13:03.834+05:30  INFO 26348 --- [OderManagement] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-12-11T15:13:03.934+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Starting OderManagementApplication using Java 17.0.12 with PID 26348 (C:\Users\rakes\Downloads\Spring codes\OderManagement\target\classes started by rakes in C:\Users\rakes\Downloads\Spring codes\OderManagement)
+2026-12-11T15:13:03.934+05:30 DEBUG 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-11T15:13:03.934+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T15:13:04.147+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T15:13:04.161+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 3 JPA repository interfaces.
+2026-12-11T15:13:04.310+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-11T15:13:04.311+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T15:13:04.311+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T15:13:04.355+05:30  INFO 26348 --- [OderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 419 ms
+2026-12-11T15:13:04.477+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T15:13:04.535+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T15:13:04.536+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-12-11T15:13:04.557+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@243062ef
+2026-12-11T15:13:04.558+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-12-11T15:13:04.560+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/odermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: odermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T15:13:04.666+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T15:13:04.685+05:30  INFO 26348 --- [OderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:13:04.869+05:30  WARN 26348 --- [OderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T15:13:05.626+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-11T15:13:05.695+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-11T15:13:05.704+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Started OderManagementApplication in 1.794 seconds (process running for 508.215)
+2026-12-11T15:13:05.707+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-11T15:13:05.708+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-11T15:13:05.710+05:30  INFO 26348 --- [OderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-11T15:13:08.542+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T15:13:08.543+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T15:13:08.549+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-12-11T15:13:08.556+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] com.item.controller.ItemController       : Before the method getItemById
+2026-12-11T15:13:08.568+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] com.item.controller.ItemController       : After the method getItemById
+2026-12-11T15:13:08.573+05:30  WARN 26348 --- [OderManagement] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.item.exceptions.ItemNotFoundException: Item not found with id : 111]
+2026-12-11T15:14:44.116+05:30  INFO 26348 --- [OderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-11T15:14:44.120+05:30  INFO 26348 --- [OderManagement] [Thread-17] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-11T15:14:44.389+05:30  INFO 26348 --- [OderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-11T15:14:44.393+05:30  INFO 26348 --- [OderManagement] [Thread-17] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:14:44.395+05:30  INFO 26348 --- [OderManagement] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-12-11T15:14:44.398+05:30  INFO 26348 --- [OderManagement] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-12-11T15:14:44.486+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Starting OderManagementApplication using Java 17.0.12 with PID 26348 (C:\Users\rakes\Downloads\Spring codes\OderManagement\target\classes started by rakes in C:\Users\rakes\Downloads\Spring codes\OderManagement)
+2026-12-11T15:14:44.486+05:30 DEBUG 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-11T15:14:44.486+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T15:14:44.712+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T15:14:44.733+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 3 JPA repository interfaces.
+2026-12-11T15:14:44.934+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-11T15:14:44.934+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T15:14:44.934+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T15:14:44.954+05:30  INFO 26348 --- [OderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 467 ms
+2026-12-11T15:14:45.080+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T15:14:45.106+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T15:14:45.107+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-12-11T15:14:45.119+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@40556c4
+2026-12-11T15:14:45.119+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-12-11T15:14:45.121+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/odermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: odermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T15:14:45.193+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T15:14:45.209+05:30  INFO 26348 --- [OderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:14:45.425+05:30  WARN 26348 --- [OderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T15:14:45.930+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-11T15:14:45.975+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-11T15:14:45.978+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Started OderManagementApplication in 1.512 seconds (process running for 608.489)
+2026-12-11T15:14:45.979+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-11T15:14:45.979+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-11T15:14:45.981+05:30  INFO 26348 --- [OderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-11T15:14:49.611+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T15:14:49.612+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T15:14:49.617+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-11T15:14:49.622+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] com.item.controller.ItemController       : Before the method getItemById
+2026-12-11T15:14:49.638+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] com.item.controller.ItemController       : Exception occured Item not found with id : 111
+2026-12-11T15:14:49.638+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] com.item.controller.ItemController       : After the method getItemById
+2026-12-11T15:14:49.641+05:30  WARN 26348 --- [OderManagement] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.item.exceptions.ItemNotFoundException: Item not found with id : 111]
+2026-12-11T15:18:56.109+05:30  INFO 26348 --- [OderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-11T15:18:56.113+05:30  INFO 26348 --- [OderManagement] [Thread-21] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-11T15:18:56.337+05:30  INFO 26348 --- [OderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-11T15:18:56.340+05:30  INFO 26348 --- [OderManagement] [Thread-21] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:18:56.341+05:30  INFO 26348 --- [OderManagement] [Thread-21] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2026-12-11T15:18:56.346+05:30  INFO 26348 --- [OderManagement] [Thread-21] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+2026-12-11T15:18:56.436+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Starting OderManagementApplication using Java 17.0.12 with PID 26348 (C:\Users\rakes\Downloads\Spring codes\OderManagement\target\classes started by rakes in C:\Users\rakes\Downloads\Spring codes\OderManagement)
+2026-12-11T15:18:56.436+05:30 DEBUG 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-11T15:18:56.436+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T15:18:56.675+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T15:18:56.700+05:30  INFO 26348 --- [OderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 3 JPA repository interfaces.
+2026-12-11T15:18:56.900+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-11T15:18:56.901+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T15:18:56.901+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T15:18:56.920+05:30  INFO 26348 --- [OderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 482 ms
+2026-12-11T15:18:57.064+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T15:18:57.089+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T15:18:57.090+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
+2026-12-11T15:18:57.102+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1cdc64a
+2026-12-11T15:18:57.102+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
+2026-12-11T15:18:57.105+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/odermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: odermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T15:18:57.188+05:30  INFO 26348 --- [OderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T15:18:57.209+05:30  INFO 26348 --- [OderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:18:57.439+05:30  WARN 26348 --- [OderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T15:18:57.967+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-12-11T15:18:58.010+05:30  INFO 26348 --- [OderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-11T15:18:58.017+05:30  INFO 26348 --- [OderManagement] [restartedMain] com.item.OderManagementApplication       : Started OderManagementApplication in 1.601 seconds (process running for 860.528)
+2026-12-11T15:18:58.019+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-11T15:18:58.019+05:30  WARN 26348 --- [OderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-11T15:18:58.019+05:30  INFO 26348 --- [OderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-11T15:19:20.885+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T15:19:20.886+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T15:19:20.889+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-12-11T15:19:20.896+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] com.item.controller.ItemController       : Before the method getItemsStartingWithName
+2026-12-11T15:19:20.896+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-3] com.item.controller.ItemController       : After the method getItemsStartingWithName
+2026-12-11T15:20:02.077+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] com.item.controller.ItemController       : Before the method getItemsStartingWithName
+2026-12-11T15:20:02.077+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-1] com.item.controller.ItemController       : After the method getItemsStartingWithName
+2026-12-11T15:20:38.458+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-2] com.item.controller.ItemController       : Before the method getItemsStartingWithName
+2026-12-11T15:20:38.458+05:30  INFO 26348 --- [OderManagement] [http-nio-8080-exec-2] com.item.controller.ItemController       : After the method getItemsStartingWithName
+2026-12-11T15:34:11.557+05:30  INFO 26348 --- [OderManagement] [RMI TCP Connection(33)-192.168.0.151] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-12-11T15:34:11.562+05:30  INFO 26348 --- [OderManagement] [RMI TCP Connection(33)-192.168.0.151] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-11T15:34:11.786+05:30  INFO 26348 --- [OderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-11T15:34:11.791+05:30  INFO 26348 --- [OderManagement] [RMI TCP Connection(33)-192.168.0.151] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T15:34:11.793+05:30  INFO 26348 --- [OderManagement] [RMI TCP Connection(33)-192.168.0.151] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown initiated...
+2026-12-11T15:34:11.801+05:30  INFO 26348 --- [OderManagement] [RMI TCP Connection(33)-192.168.0.151] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown completed.

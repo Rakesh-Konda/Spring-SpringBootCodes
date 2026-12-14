@@ -1,0 +1,34 @@
+package com.item.service.impl;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.item.dao.ItemRepository;
+import com.item.dto.AddItemRequestDTO;
+import com.item.model.Item;
+import com.item.service.ItemService;
+
+@Service
+public class ItemServiceImpl implements ItemService {
+	
+	@Autowired
+	ItemRepository itemRepository;
+
+	@Override
+	public Item saveItem(AddItemRequestDTO addItemRequestDTO) {
+		
+		Item item = new Item();
+		
+		item.setBrand(addItemRequestDTO.getBrand());
+		item.setCategory(addItemRequestDTO.getCategory());
+		item.setItemName(addItemRequestDTO.getItemName());
+		item.setPrice(addItemRequestDTO.getPrice());
+		item.setQuantity(addItemRequestDTO.getQuantity());
+		item.setDiscount(0);
+		
+		itemRepository.save(item);
+		
+		return null;
+	}
+
+}

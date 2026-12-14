@@ -1,0 +1,11 @@
+package com.item.service;
+
+import com.item.dto.AddItemRequestDTO;
+import com.item.dto.ItemResponseDTO;
+import com.item.model.Item;
+
+public interface ItemService {
+
+	public ItemResponseDTO saveItem(AddItemRequestDTO addItemRequestDTO);
+	
+}

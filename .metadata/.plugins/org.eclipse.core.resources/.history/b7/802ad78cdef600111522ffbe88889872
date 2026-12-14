@@ -1,0 +1,9 @@
+spring.application.name=SpringProfiles
+
+
+spring.jpa.hibernate.ddl-auto=create
+
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+spring.profiles.active=dev

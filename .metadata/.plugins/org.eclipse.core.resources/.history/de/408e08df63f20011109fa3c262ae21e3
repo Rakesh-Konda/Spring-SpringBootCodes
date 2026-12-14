@@ -1,0 +1,53 @@
+package com.item.controller;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.item.dto.AddItemRequestDTO;
+import com.item.dto.ItemResponseDTO;
+import com.item.model.Item;
+import com.item.service.impl.ItemServiceImpl;
+
+@RestController()
+@RequestMapping("/items")
+public class ItemController {
+	
+	@Autowired
+	ItemServiceImpl itemServiceImpl;
+	
+//	@PostMapping("/add")
+//	public Item addItem(@RequestBody Item item) {
+//		return itemServiceImpl.saveItem(item);
+//	}
+	
+	
+	@PostMapping("/add")
+	public ItemResponseDTO addItem(@RequestBody AddItemRequestDTO addItemRequestDTO) {
+		
+		return  itemServiceImpl.saveItem(addItemRequestDTO);
+		
+	}
+	
+	@GetMapping("/{id}")
+	public ItemResponseDTO getItemById(@PathVariable long id) {
+		
+		return itemServiceImpl.getItemById(id);
+		
+	}
+	
+	@GetMapping
+	public List<ItemResponseDTO> getAllItems(){
+		
+		return itemServiceImpl.getAllItems();
+
+		
+	}
+
+}

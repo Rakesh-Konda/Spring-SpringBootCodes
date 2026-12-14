@@ -1,0 +1,11 @@
+package com.item.exceptions;
+
+public class ItemNotFoundException extends RuntimeException {
+
+	public String handleItemNotFoundException {
+
+		
+		
+	}
+	
+}

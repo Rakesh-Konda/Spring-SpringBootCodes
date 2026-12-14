@@ -1,0 +1,5 @@
+package com.rock.configs;
+
+public class SecurityConfigs {
+
+}

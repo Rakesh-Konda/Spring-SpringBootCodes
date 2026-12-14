@@ -1,0 +1,58 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context
+           https://www.springframework.org/schema/context/spring-context.xsd">
+
+		<context:property-placeholder location="classpath:application.properties"/>
+        <context:component-scan base-package="spring.com"/>
+
+<!--        <bean class="spring.com.Student" id="std1">
+	        <property name="id" value="1"></property>
+	        <property name ="name" value="Rock"></property>
+       
+       </bean>
+       
+       <bean class="spring.com.Student" id="std2">
+       	<constructor-arg value="2"> </constructor-arg>
+       	<constructor-arg value="Neha"></constructor-arg>
+       
+       </bean>-->
+       
+     <!--  <bean class= "spring.com.Student" id="std">
+       	 	<property name="id" value="1"></property>
+	        <property name ="name" value="Rock"></property>
+	        <property name="skills" >
+		        <list>
+			        <value> Java</value>
+			        <value>Automation</value>
+		        </list>
+	        </property>
+	        
+	        <property name="education">
+		        <map>
+			        <entry key="B tech" value="90"></entry>
+			        <entry key="Inter" value="99"></entry>
+		        </map>
+	        </property>
+       </bean>-->
+
+
+		<!--<bean class="spring.com.User" id="user" autowire="byName">
+			<property name="name" value="Shiva"></property>
+			<property name="address" ref="add"></property>
+			
+		</bean>-->
+		
+		<!--<bean class="spring.com.Address" id="address">
+			<property name="street" value="Hyd"></property>
+			<property name="hNo" value="12"></property>
+		</bean>-->
+		
+</beans>
+
+
+

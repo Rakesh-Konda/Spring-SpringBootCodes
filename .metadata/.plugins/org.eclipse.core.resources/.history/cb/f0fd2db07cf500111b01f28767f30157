@@ -1,0 +1,5 @@
+package com.rock.dto;
+
+public class PersonResponseDTO {
+
+}

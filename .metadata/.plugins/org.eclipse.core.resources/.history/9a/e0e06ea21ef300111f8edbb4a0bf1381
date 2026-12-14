@@ -1,0 +1,20 @@
+package com.item.service.impl;
+
+import org.springframework.stereotype.Service;
+
+import com.item.dto.NewOrderRequestDTO;
+import com.item.dto.OrderResponseDTO;
+import com.item.service.OrderService;
+
+@Service
+public class OrderServiceImpl implements OrderService {
+
+	@Override
+	public OrderResponseDTO placeOrder(NewOrderRequestDTO newOrderRequestDTO) {
+		
+		
+		
+		return null;
+	}
+
+}

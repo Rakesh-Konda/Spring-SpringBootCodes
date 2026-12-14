@@ -1,0 +1,24 @@
+package com.rock.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.core.userdetails.UserDetails;
+import org.springframework.security.core.userdetails.UserDetailsService;
+import org.springframework.security.core.userdetails.UsernameNotFoundException;
+import org.springframework.stereotype.Service;
+
+import com.rock.dao.RepositoryClass;
+
+@Service
+public class GetUserDetails implements UserDetailsService {
+	
+	@Autowired
+	RepositoryClass repositoryClass;
+
+	@Override
+	public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
+		
+		repositoryClass.findByusername(username);
+		return null;
+	}
+
+}

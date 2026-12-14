@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SpringProfiles/src/main/resources/application-dev.properties&apos; to &apos;application-dev.yml&apos;" description="Rename resource &apos;application-dev.properties&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/resources/application-dev.properties" name="application-dev.yml" stamp="1797155735988" updateReferences="true"/>
+</session>
