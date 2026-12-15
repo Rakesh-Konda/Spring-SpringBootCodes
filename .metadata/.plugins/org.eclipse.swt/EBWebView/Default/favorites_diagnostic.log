@@ -1579,3 +1579,172 @@
 2026-12-14 14:30:50.557: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-14 14:30:50.557: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-14 16:18:39.181: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-14 16:53:37.788: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-14 16:53:37.788: [INFO] Profiles total count: 1
+2026-12-14 16:53:37.788: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-14 16:53:37.788: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-14 16:53:37.788: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-14 16:53:37.788: [INFO] OnDoneLoading sync enabled: 0
+2026-12-14 16:53:37.788: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-14 16:53:37.788: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-14 16:53:37.788: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-14 17:06:59.324: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:20:25.730: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:20:25.731: [INFO] Profiles total count: 1
+2026-12-15 07:20:25.731: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:20:25.731: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:20:25.731: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:20:25.731: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:20:25.731: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:20:25.731: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:20:25.731: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:20:25.923: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:20:46.040: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:20:46.040: [INFO] Profiles total count: 1
+2026-12-15 07:20:46.040: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:20:46.040: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:20:46.040: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:20:46.040: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:20:46.040: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:20:46.040: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:20:46.040: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:20:51.135: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:23:04.006: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:23:04.006: [INFO] Profiles total count: 1
+2026-12-15 07:23:04.006: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:23:04.006: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:23:04.006: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:23:04.006: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:23:04.006: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:23:04.006: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:23:04.006: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:23:11.079: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:23:11.144: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:23:11.144: [INFO] Profiles total count: 1
+2026-12-15 07:23:11.144: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:23:11.144: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:23:11.144: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:23:11.144: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:23:11.144: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:23:11.144: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:23:11.144: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:23:19.272: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:25:54.887: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:25:54.887: [INFO] Profiles total count: 1
+2026-12-15 07:25:54.887: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:25:54.887: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:25:54.887: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:25:54.887: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:25:54.887: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:25:54.887: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:25:54.887: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:26:00.432: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:36:21.459: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:36:21.459: [INFO] Profiles total count: 1
+2026-12-15 07:36:21.459: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:36:21.459: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:36:21.459: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:36:21.459: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:36:21.459: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:36:21.459: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:36:21.459: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:36:21.579: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:36:30.120: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:36:30.120: [INFO] Profiles total count: 1
+2026-12-15 07:36:30.120: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:36:30.120: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:36:30.120: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:36:30.120: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:36:30.120: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:36:30.120: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:36:30.120: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:36:30.341: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:40:12.252: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:40:12.252: [INFO] Profiles total count: 1
+2026-12-15 07:40:12.252: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:40:12.252: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:40:12.252: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:40:12.252: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:40:12.252: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:40:12.252: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:40:12.252: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:40:12.483: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:40:40.054: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:40:40.055: [INFO] Profiles total count: 1
+2026-12-15 07:40:40.055: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:40:40.055: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:40:40.055: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:40:40.055: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:40:40.055: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:40:40.055: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:40:40.055: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:42:59.705: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:44:23.765: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:44:23.765: [INFO] Profiles total count: 1
+2026-12-15 07:44:23.765: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:44:23.765: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:44:23.765: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:44:23.765: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:44:23.765: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:44:23.765: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:44:23.765: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:44:29.057: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:44:59.358: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:44:59.358: [INFO] Profiles total count: 1
+2026-12-15 07:44:59.358: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:44:59.358: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:44:59.358: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:44:59.358: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:44:59.358: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:44:59.358: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:44:59.358: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:45:03.632: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:46:19.566: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:46:19.566: [INFO] Profiles total count: 1
+2026-12-15 07:46:19.566: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:46:19.566: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:46:19.566: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:46:19.566: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:46:19.566: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:46:19.566: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:46:19.566: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:46:19.750: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:47:19.795: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:47:19.795: [INFO] Profiles total count: 1
+2026-12-15 07:47:19.795: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:47:19.795: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:47:19.795: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:47:19.795: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:47:19.795: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:47:19.795: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:47:19.795: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:47:22.337: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 07:49:17.419: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:49:17.420: [INFO] Profiles total count: 1
+2026-12-15 07:49:17.420: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:49:17.420: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 07:49:17.420: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 07:49:17.420: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 07:49:17.420: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 07:49:17.420: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 07:49:17.420: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 13:16:43.241: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 13:17:50.939: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 13:17:50.939: [INFO] Profiles total count: 1
+2026-12-15 13:17:50.939: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 13:17:50.939: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 13:17:50.939: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 13:17:50.939: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 13:17:50.939: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 13:17:50.939: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 13:17:50.939: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 13:17:51.151: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-15 13:18:11.934: [INFO] CurrentProfilePath: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 13:18:11.934: [INFO] Profiles total count: 1
+2026-12-15 13:18:11.934: [INFO] Profile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 13:18:11.934: [INFO] LastUsedProfileDir: C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-15 13:18:11.934: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\rakes\Downloads\Spring codes\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T06:59:50.600Z
+2026-12-15 13:18:11.934: [INFO] OnDoneLoading sync enabled: 0
+2026-12-15 13:18:11.934: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-15 13:18:11.934: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-15 13:18:11.934: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

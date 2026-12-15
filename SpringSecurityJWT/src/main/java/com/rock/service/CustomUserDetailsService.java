@@ -22,6 +22,8 @@ public class CustomUserDetailsService implements UserDetailsService{
 	@Autowired
 	RepositoryClass repositoryClass;
 	
+	
+	
 	@Override
 	public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
 		
