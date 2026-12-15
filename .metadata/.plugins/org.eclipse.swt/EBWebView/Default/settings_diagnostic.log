@@ -2556,3 +2556,5 @@
 {"logTime": "1215/143050", "level": "INFO", "message": "Preference changed: name=account_tracker_service_last_update, new_value=\"13441818650570441\", source=unknown"}
 {"logTime": "1215/143050", "level": "INFO", "message": "Preference changed: name=commerce_daily_metrics_last_update_time, new_value=\"13441818650570481\", source=unknown"}
 {"logTime": "1215/143100", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1215/150300", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=2, source=unknown"}
+{"logTime": "1215/150300", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=3, source=unknown"}

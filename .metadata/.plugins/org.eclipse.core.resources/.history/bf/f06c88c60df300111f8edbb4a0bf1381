@@ -1,7 +1,0 @@
-package com.item.service.impl;
-
-import com.item.service.OrderService;
-
-public class OrderServiceImpl implements OrderService {
-
-}

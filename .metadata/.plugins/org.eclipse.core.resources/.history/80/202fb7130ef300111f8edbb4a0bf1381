@@ -1,5 +1,0 @@
-package com.item.dto;
-
-public class NewOrderItemRequestDTO {
-
-}
